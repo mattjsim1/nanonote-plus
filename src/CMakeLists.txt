@@ -15,6 +15,7 @@ set(APPLIB_SRCS
     LinkExtension.cpp
     MainWindow.cpp
     MoveLinesExtension.cpp
+    NoteTab.cpp
     Resources.cpp
     Settings.cpp
     SettingsDialog.cpp
@@ -72,17 +73,7 @@ ecm_add_app_icon(
         appicon/256-apps-${APP_NAME}.png
         appicon/sc-apps-${APP_NAME}.svg
 )
-add_executable(${APP_NAME} WIN32 MACOSX_BUNDLE ${APP_SRCS})
-
-if (APPLE)
-    configure_file(
-        ${CMAKE_CURRENT_SOURCE_DIR}/macos/Info.plist.in
-        ${CMAKE_CURRENT_BINARY_DIR}/macos/Info.plist
-    )
-    set_target_properties(${APP_NAME} PROPERTIES
-        MACOSX_BUNDLE_INFO_PLIST ${CMAKE_CURRENT_BINARY_DIR}/macos/Info.plist
-    )
-endif()
+add_executable(${APP_NAME} ${APP_SRCS})
 
 target_link_libraries(${APP_NAME}
     ${APPLIB_NAME}
@@ -92,7 +83,6 @@ target_link_libraries(${APP_NAME}
 # Install
 install(
     TARGETS ${APP_NAME}
-    BUNDLE DESTINATION .
     RUNTIME DESTINATION ${BIN_INSTALL_DIR}
 )
 
@@ -101,23 +91,11 @@ install(
     DESTINATION ${DATA_INSTALL_DIR}/translations
 )
 
-if (UNIX AND NOT APPLE)
-    install(FILES linux/${APP_NAME}.desktop
-        DESTINATION share/applications
-        RENAME ${INVERSE_ORGANIZATION_NAME}.${APP_NAME}.desktop
-    )
-    install(FILES linux/${APP_NAME}.metainfo.xml
-        DESTINATION share/metainfo
-        RENAME ${INVERSE_ORGANIZATION_NAME}.${APP_NAME}.metainfo.xml
-    )
-endif()
-
-if (WIN32)
-    include(DeployQt)
-    windeployqt(${APP_NAME})
-endif()
-
-if (APPLE)
-    include(DeployQt)
-    macdeployqt(${APP_NAME})
-endif()
+install(FILES linux/${APP_NAME}.desktop
+    DESTINATION share/applications
+    RENAME ${APP_ID}.desktop
+)
+install(FILES linux/${APP_NAME}.metainfo.xml
+    DESTINATION share/metainfo
+    RENAME ${APP_ID}.metainfo.xml
+)

@@ -1,19 +1,22 @@
 cmake_minimum_required(VERSION 3.17)
-project(nanonote
+project(nanonote-plus
     VERSION 1.5.0
-    DESCRIPTION "Minimalist note taking application for short-lived notes"
-    HOMEPAGE_URL "https://github.com/agateau/nanonote"
+    DESCRIPTION "Minimalist note taking application, with tabs"
+    HOMEPAGE_URL "https://github.com/mattjsim1/nanonote-plus"
 )
 include(CTest)
 
-set(AUTHOR_NAME "Aurélien Gâteau")
-set(AUTHOR_EMAIL "mail@agateau.com")
-set(ORGANIZATION_NAME "agateau.com")
-set(INVERSE_ORGANIZATION_NAME "com.agateau")
+# Nanonote+ is a fork of Nanonote by Aurélien Gâteau (https://github.com/agateau/nanonote)
+set(AUTHOR_NAME "mattjsim1")
+set(AUTHOR_EMAIL "")
+set(ORGANIZATION_NAME "mattjsim1")
+set(INVERSE_ORGANIZATION_NAME "io.github.mattjsim1")
 
-set(APP_HUMAN_NAME "Nanonote")
+set(APP_HUMAN_NAME "Nanonote+")
 
 set(APP_NAME ${PROJECT_NAME})
+# Identifies the app to the desktop: menu entry, icon, window matching, app stores
+set(APP_ID "${INVERSE_ORGANIZATION_NAME}.nanonote_plus")
 set(APPLIB_NAME ${PROJECT_NAME}lib)
 
 list(APPEND CMAKE_MODULE_PATH ${CMAKE_CURRENT_SOURCE_DIR}/cmake)
@@ -24,22 +27,10 @@ find_package(ECM REQUIRED NO_MODULE)
 list(APPEND CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
 
 # Installation directories
-if (UNIX AND NOT APPLE)
-    include(GNUInstallDirs)
-    set(DATA_INSTALL_DIR "${CMAKE_INSTALL_DATADIR}/${APP_NAME}")
-    set(BIN_INSTALL_DIR "bin")
-    set(BIN_TO_DATA_DIR "../${DATA_INSTALL_DIR}")
-endif()
-if (WIN32)
-    set(DATA_INSTALL_DIR ".")
-    set(BIN_INSTALL_DIR ".")
-    set(BIN_TO_DATA_DIR ".")
-endif()
-if (APPLE)
-    set(DATA_INSTALL_DIR "${APP_NAME}.app/Contents/Resources")
-    set(BIN_INSTALL_DIR "${APP_NAME}.app/Contents/MacOS")
-    set(BIN_TO_DATA_DIR "../Resources")
-endif()
+include(GNUInstallDirs)
+set(DATA_INSTALL_DIR "${CMAKE_INSTALL_DATADIR}/${APP_NAME}")
+set(BIN_INSTALL_DIR "bin")
+set(BIN_TO_DATA_DIR "../${DATA_INSTALL_DIR}")
 
 # Build flags
 if (CMAKE_COMPILER_IS_GNUCXX OR CMAKE_COMPILER_IS_CLANGXX)

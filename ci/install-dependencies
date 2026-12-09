@@ -10,14 +10,6 @@ SRC_DIR=$CI_DIR/..
 
 . $CI_DIR/lib/common.sh
 
-QT_ARCH_WINDOWS=win64_mingw
-QT_MINGW=tools_mingw1310
-QT_MINGW_PATH=mingw1310_64/bin
-QT_ARCH_MACOS=clang_64
-QT_VERSION=6.8.3
-
-ECM_VERSION=6.11.0
-
 CMAKE_VERSION=3.31.\*
 CMAKE_GENERATOR=Ninja
 
@@ -36,12 +28,8 @@ prepend_path() {
     export PATH=$1:$PATH
 }
 
-if is_windows ; then
-    CMAKE_GENERATOR="MinGW Makefiles"
-fi
-
 . $CI_DIR/lib/common-dependencies.sh
-. $CI_DIR/lib/$OS-dependencies.sh
+. $CI_DIR/lib/linux-dependencies.sh
 
 INST_DIR=$1
 mkdir -p $INST_DIR
@@ -51,10 +39,6 @@ pushd $PWD > /dev/null
 cd $INST_DIR
 INST_DIR=$PWD
 popd
-
-if is_windows ; then
-    INST_DIR=$(cygpath $INST_DIR)
-fi
 
 ENV_FILE=$INST_DIR/env.sh
 

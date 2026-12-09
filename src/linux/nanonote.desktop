@@ -1,9 +1,0 @@
-[Desktop Entry]
-Name=Nanonote
-GenericName=Note taking application
-Comment=Minimalist note taking application
-Type=Application
-Exec=nanonote
-Icon=nanonote
-Terminal=false
-Categories=Qt;Utility;TextEditor;

@@ -1,5 +1,8 @@
 #include "Settings.h"
 
+#include <QDateTime>
+#include <QDir>
+#include <QFileInfo>
 #include <QFontDatabase>
 #include <QSettings>
 #include <QStandardPaths>
@@ -8,8 +11,26 @@ Settings::Settings(QObject* parent) : QObject(parent) {
 }
 
 QString Settings::notePath() {
-    QString dirPath = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
-    return dirPath + "/nanonote.txt";
+    return notesDir() + "/nanonote.txt";
+}
+
+QString Settings::notesDir() {
+    return QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+}
+
+QString Settings::newNotePath(const QStringList& takenPaths) {
+    QString stem =
+        notesDir() + "/notes/note-" + QDateTime::currentDateTime().toString("yyyyMMdd-HHmmss");
+    QString path = stem + ".txt";
+    for (int idx = 2; QFileInfo::exists(path) || takenPaths.contains(path); ++idx) {
+        path = QString("%1-%2.txt").arg(stem).arg(idx);
+    }
+    return path;
+}
+
+bool Settings::isInternalPath(const QString& path) {
+    QString dir = QDir::cleanPath(QFileInfo(notesDir()).absoluteFilePath()) + '/';
+    return QDir::cleanPath(QFileInfo(path).absoluteFilePath()).startsWith(dir);
 }
 
 void Settings::load() {
@@ -27,6 +48,11 @@ void Settings::load() {
     }
 
     setAlwaysOnTop(settings.value("alwaysOnTop").toBool());
+
+    if (settings.contains("openTabs")) {
+        mOpenTabs = settings.value("openTabs").toStringList();
+    }
+    mCurrentTabIndex = settings.value("currentTabIndex", 0).toInt();
 }
 
 void Settings::save() {
@@ -34,6 +60,10 @@ void Settings::save() {
     settings.setValue("geometry", geometry());
     settings.setValue("font", font());
     settings.setValue("alwaysOnTop", alwaysOnTop());
+    if (mOpenTabs.has_value()) {
+        settings.setValue("openTabs", mOpenTabs.value());
+    }
+    settings.setValue("currentTabIndex", mCurrentTabIndex);
 }
 
 QFont Settings::defaultFont() const {
@@ -74,4 +104,20 @@ void Settings::setGeometry(const QRect& value) {
     }
     mGeometry = value;
     geometryChanged(value);
+}
+
+std::optional<QStringList> Settings::openTabs() const {
+    return mOpenTabs;
+}
+
+void Settings::setOpenTabs(const QStringList& paths) {
+    mOpenTabs = paths;
+}
+
+int Settings::currentTabIndex() const {
+    return mCurrentTabIndex;
+}
+
+void Settings::setCurrentTabIndex(int index) {
+    mCurrentTabIndex = index;
 }

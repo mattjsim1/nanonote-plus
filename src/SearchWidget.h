@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QPointer>
 #include <QTextCursor>
 #include <QTextDocument>
 #include <QWidget>
@@ -24,6 +25,9 @@ public:
     void initialize(const QString& text);
     void uninitialize();
 
+    /// Makes the widget search in another TextEdit (used when switching tabs)
+    void setTextEdit(TextEdit* textEdit);
+
 signals:
     void closeClicked();
 
@@ -41,7 +45,8 @@ private:
     void updateLineEdit();
 
     const std::unique_ptr<Ui::SearchWidget> mUi;
-    TextEdit* const mTextEdit;
+    QPointer<TextEdit> mTextEdit;
+    QMetaObject::Connection mTextChangedConnection;
 
     std::vector<int> mMatchPositions;
     // The content of the TextEdit last time we did a search

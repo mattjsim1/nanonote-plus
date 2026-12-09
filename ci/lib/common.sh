@@ -10,14 +10,8 @@ detect_os() {
     Linux)
         OS="linux"
         ;;
-    Darwin)
-        OS="macos"
-        ;;
-    MINGW*)
-        OS="windows"
-        ;;
     *)
-        echo "Unknown OS. uname printed '$out'"
+        echo "Only Linux is supported. uname printed '$out'"
         exit 1
         ;;
     esac
@@ -25,14 +19,6 @@ detect_os() {
 
 is_linux() {
     [ "$OS" = "linux" ]
-}
-
-is_macos() {
-    [ "$OS" = "macos" ]
-}
-
-is_windows() {
-    [ "$OS" = "windows" ]
 }
 
 has_command() {
@@ -54,9 +40,6 @@ mkabsdir() {
 
 init_run_as_root() {
     RUN_AS_ROOT=""
-    if is_windows ; then
-        return
-    fi
     if [ $(id -u) = "0" ] ; then
         # Already root
         return
@@ -117,8 +100,4 @@ install_prebuilt_executable() {
 detect_os
 init_run_as_root
 
-if is_macos ; then
-    NPROC=$(sysctl -n hw.ncpu)
-else
-    NPROC=$(nproc)
-fi
+NPROC=$(nproc)

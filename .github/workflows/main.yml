@@ -17,16 +17,9 @@ jobs:
         run: CLANG_FORMAT_CMD=./clang-format ci/check-codingstyle
 
   build:
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-24.04
     env:
       PYTHONUNBUFFERED: 1
-    strategy:
-      fail-fast: false
-      matrix:
-        os:
-          - ubuntu-24.04
-          - macos-15-intel
-          - windows-2022
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,5 +35,5 @@ jobs:
         shell: bash
       - uses: actions/upload-artifact@v4
         with:
-          name: artifacts-${{ matrix.os }}
+          name: artifacts-ubuntu-24.04
           path: build/nanonote[-_]*.*

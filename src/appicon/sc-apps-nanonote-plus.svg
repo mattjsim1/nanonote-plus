@@ -72,20 +72,20 @@
   </sodipodi:namedview>
   <g
      id="g920"
-     style="fill:#42a5f5;stroke:#2196f3"
+     style="fill:#a9afb5;stroke:#8d949b"
      transform="translate(0,24)" />
   <g
      transform="translate(21.5,23.875)"
      id="g920-6"
-     style="fill:#42a5f5;stroke:#2196f3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round">
+     style="fill:#a9afb5;stroke:#8d949b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round">
     <path
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path912-2"
        d="M 34.5,29.5 V 26.625"
-       style="fill:#42a5f5;fill-rule:evenodd;stroke:#1976d2;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:#a9afb5;fill-rule:evenodd;stroke:#6f777f;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#42a5f5;fill-opacity:1;fill-rule:nonzero;stroke:#1976d2;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate"
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#a9afb5;fill-opacity:1;fill-rule:nonzero;stroke:#6f777f;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate"
        d="M 37.5,24 V 13 c 0,-0.554 -0.3345,-1 -0.75,-1 h -4.5 c -0.4155,0 -0.75,0.446 -0.75,1 v 11 c 0,6 6,6 6,0 z"
        id="path910-9"
        inkscape:connector-curvature="0"
@@ -95,15 +95,15 @@
        inkscape:connector-curvature="0"
        id="rect907-1"
        d="m 38.5,3.5 v 9.625 c 0,0.554 -0.446,1 -1,1 h -6 c -0.554,0 -1,-0.446 -1,-1 V 3.5 c 0,-5.5 8,-5.5 8,0 z"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#42a5f5;fill-opacity:1;fill-rule:nonzero;stroke:#1976d2;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#a9afb5;fill-opacity:1;fill-rule:nonzero;stroke:#6f777f;stroke-width:1;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
     <path
-       style="fill:#42a5f5;fill-rule:evenodd;stroke:#1976d2;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#a9afb5;fill-rule:evenodd;stroke:#6f777f;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 40.5,12.125 v -9"
        id="path914-2"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <path
-       style="fill:#bbdefb;fill-rule:evenodd;stroke:#bbdefb;stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:#f1f3f5;fill-rule:evenodd;stroke:#f1f3f5;stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
        d="M 32.5,3.5000001 V 12.5"
        id="path924-7"
        inkscape:connector-curvature="0" />
@@ -111,7 +111,7 @@
        inkscape:connector-curvature="0"
        id="path941-0"
        d="m 33.5,16.000001 v 9.5"
-       style="fill:#bbdefb;fill-rule:evenodd;stroke:#bbdefb;stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" />
+       style="fill:#f1f3f5;fill-rule:evenodd;stroke:#f1f3f5;stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" />
   </g>
   <g
      id="g1035"
@@ -123,7 +123,7 @@
        height="4"
        width="3"
        id="rect1018"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#1976d2;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.49065337;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#e2231a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.49065337;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
     <rect
        ry="0"
        y="2"
@@ -131,9 +131,9 @@
        height="16"
        width="5"
        id="rect1012"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#64b5f6;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4906534;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#c3c8cd;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4906534;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
     <rect
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#1976d2;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.49065337;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate"
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#6f777f;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.49065337;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate"
        id="rect1014"
        width="5"
        height="8"
@@ -144,19 +144,19 @@
        inkscape:connector-curvature="0"
        id="path1016"
        d="m 52,26 h 5 l -2.5,4 z"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#64b5f6;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4906534;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#c3c8cd;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.4906534;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
     <path
        sodipodi:nodetypes="ccc"
        inkscape:connector-curvature="0"
        id="path1020"
        d="M 58.5,13 V 4 h -6"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#1976d2;stroke-width:0.98130676;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#6f777f;stroke-width:0.98130676;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
     <path
        sodipodi:nodetypes="ccccccc"
        inkscape:connector-curvature="0"
        id="rect1022"
        d="M 54.5,-1 V 30 L 57,26 V 2 h -1 v -3 z"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#0d47a1;fill-opacity:0.2216749;fill-rule:nonzero;stroke:none;stroke-width:0.4906534;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:1;vector-effect:none;fill:#2e3338;fill-opacity:0.2216749;fill-rule:nonzero;stroke:none;stroke-width:0.4906534;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;enable-background:accumulate" />
   </g>
   <use
      x="0"

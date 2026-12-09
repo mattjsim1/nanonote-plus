@@ -6,10 +6,13 @@ add_executable(tests
     tests.cpp
     IndentExtensionTest.cpp
     SyntaxHighlighterTest.cpp
+    MainWindowTest.cpp
     MoveLinesExtensionTest.cpp
+    NoteTabTest.cpp
     SearchWidgetTest.cpp
     Catch2QtUtils.cpp
     TaskExtensionTest.cpp
+    TempDataHome.cpp
     TextUtils.cpp
 )
 

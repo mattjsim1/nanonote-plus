@@ -6,7 +6,6 @@
 #include <QIcon>
 #include <QLibraryInfo>
 #include <QLocale>
-#include <QStyleHints>
 #include <QTranslator>
 
 #include <singleapplication.h>
@@ -33,23 +32,15 @@ static void loadTranslations(QObject* parent) {
     }
 }
 
-/**
- * Initialize QIcon so that QIcon::fromTheme() finds our icons on Windows and macOS
- */
-static void initFallbackIcons() {
-#if defined(Q_OS_WINDOWS) || defined(Q_OS_MACOS)
-    // A theme name must be defined othewise QIcon::fromTheme won't look in fallbackSearchPaths
-    QIcon::setThemeName(APP_NAME);
-    QIcon::setFallbackSearchPaths(QIcon::fallbackSearchPaths() << ":/icons");
-#endif
-}
-
 int main(int argc, char* argv[]) {
     SingleApplication app(argc, argv);
     Q_INIT_RESOURCE(app);
     app.setOrganizationName(ORGANIZATION_NAME);
     app.setApplicationName(APP_NAME);
     app.setApplicationVersion(APP_VERSION);
+    app.setApplicationDisplayName(APP_HUMAN_NAME);
+    // Lets the desktop match the window with its menu entry and icon
+    app.setDesktopFileName(APP_ID);
 
     QIcon icon;
     icon.addPixmap(QString(":/appicon/sc-apps-%1.svg").arg(APP_NAME));
@@ -58,12 +49,6 @@ int main(int argc, char* argv[]) {
         icon.addPixmap(QString(":/appicon/%1-apps-%2.png").arg(size).arg(APP_NAME));
     }
     app.setWindowIcon(icon);
-#ifdef Q_OS_MACOS
-    app.setAttribute(Qt::AA_DontShowShortcutsInContextMenus, false);
-    QGuiApplication::styleHints()->setShowShortcutsInContextMenus(true);
-#endif
-
-    initFallbackIcons();
 
     loadTranslations(&app);
 

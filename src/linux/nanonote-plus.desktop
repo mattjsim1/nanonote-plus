@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Nanonote+
+GenericName=Note taking application
+Comment=Minimalist note taking application, with tabs
+Type=Application
+Exec=nanonote-plus
+Icon=io.github.mattjsim1.nanonote_plus
+Terminal=false
+Categories=Qt;Utility;TextEditor;

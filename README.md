@@ -1,48 +1,46 @@
-[![Build Status](https://github.com/agateau/nanonote/actions/workflows/main.yml/badge.svg)](https://github.com/agateau/nanonote/actions/workflows/main.yml)
+<p align="center">
+  <img src="src/appicon/256-apps-nanonote-plus.png" width="128" alt="Nanonote+ icon">
+</p>
 
-# Nanonote
+<h1 align="center">Nanonote+</h1>
 
-Nanonote is a minimalist note taking application.
+Nanonote+ is a minimal note-taking tool forked from [Nanonote](https://github.com/agateau/nanonote), with a personal twist: file-saving and tab functionality.
 
 ![Screenshot](screenshot.png)
 
-It automatically saves anything you type. Being minimalist means it has no synchronisation, does not support multiple documents, images or any advanced formatting (the only formatting is highlighting URLs and Markdown-like headings).
+## What's different from Nanonote?
 
-It is developed and tested on Linux but also works on macOS and Windows as well.
+I'm a big fan of Nanonote's minimal design philosophy, but wanted to tailor it to my liking:
 
-## Packages
+- **Tabs**: each note gets its own tab. `Ctrl+N` opens a new tab, `Ctrl+W` closes it, `Ctrl+Tab` or `Alt+1`…`Alt+9` switch between them. Tabs are named after the first line of the note.
+- **Files**: `Ctrl+S` saves a note as a text file anywhere on disk, `Ctrl+Shift+S` saves it under a new name, and `Ctrl+O` opens existing text files. Any changes are autosaved.
 
-Binary packages for Linux, macOS and Windows are available on the [release page][].
+- **Tabs come back**: Nanonote+ reopens your tabs when it starts.
+- **Icon**: My personal twist on Nanonote's well-designed original- a slick monotone color with flair of red on the cap. 
 
-[release page]: https://github.com/agateau/nanonote/releases
+Everything else works like Nanonote: automatic saving, checkable lists, clickable links, search and display options like "Always on Top".
 
-It is also possible to use it as a flake. See the [example](nix/example.nix) in the nix folder.
-The flake is only teted on x86 linux, but should work on all nix system types.
+## How it works:
 
-## Tips and tricks
+Nanonote+ automatically saves anything you type. Each note gets its own tab, and notes can be saved to, or opened from, any text file. 
 
-Even if Nanonote has a minimalist user interface, it comes with some handy shortcuts. Learn more about them from the [tips and tricks page](docs/tips.md).
+Being minimalist means no synchronisation, images or any advanced formatting. The only formatting is highlighting URLs and Markdown-like headings.
 
-## Building it
+More shortcuts can be found in [docs/tips.md.](docs/tips.md)
 
-Nanonote requires Qt 6 and CMake. To build it, do the following:
 
-Get the source:
+## Download / Install:
+
+Linux only.
+
+Download the latest package from the [Releases page](https://github.com/mattjsim1/nanonote-plus/releases):
+
+- `.deb` for Debian, Ubuntu, Linux Mint and other Debian-based distributions
+- `.rpm` for Fedora, openSUSE and other RPM-based distributions
+
+Then open the file with your software center, or install it from a terminal:
 
 ```
-git clone https://github.com/agateau/nanonote
-cd nanonote
-git submodule update --init
+sudo apt install ./nanonote-plus_*.deb    # Debian, Ubuntu, Mint
+sudo dnf install ./nanonote-plus-*.rpm    # Fedora
 ```
-
-Build Nanonote:
-
-```
-mkdir build
-cd build
-cmake ..
-make
-sudo make install
-```
-
-You can also build rpm and deb files using `make package` after `make`.

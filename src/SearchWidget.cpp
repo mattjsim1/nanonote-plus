@@ -6,7 +6,7 @@
 #include "TextEdit.h"
 
 SearchWidget::SearchWidget(TextEdit* textEdit, QWidget* parent)
-        : QWidget(parent), mUi(new Ui::SearchWidget), mTextEdit(textEdit) {
+        : QWidget(parent), mUi(new Ui::SearchWidget) {
     mUi->setupUi(this);
     layout()->setContentsMargins(0, 0, 0, 0);
     setFocusProxy(mUi->lineEdit);
@@ -17,7 +17,7 @@ SearchWidget::SearchWidget(TextEdit* textEdit, QWidget* parent)
 
     connect(mUi->nextButton, &QToolButton::clicked, this, &SearchWidget::selectNextMatch);
     connect(mUi->previousButton, &QToolButton::clicked, this, &SearchWidget::selectPreviousMatch);
-    connect(mTextEdit, &TextEdit::textChanged, this, &SearchWidget::onDocumentChanged);
+    setTextEdit(textEdit);
     connect(mUi->lineEdit, &QLineEdit::textChanged, this, &SearchWidget::onLineEditChanged);
     connect(mUi->closeButton, &QToolButton::clicked, this, &SearchWidget::closeClicked);
     connect(mUi->lineEdit, &QLineEdit::returnPressed, this, &SearchWidget::selectNextMatch);
@@ -39,7 +39,33 @@ void SearchWidget::uninitialize() {
     removeHighlights();
 }
 
+void SearchWidget::setTextEdit(TextEdit* textEdit) {
+    if (mTextEdit == textEdit) {
+        return;
+    }
+    if (mTextEdit) {
+        removeHighlights();
+    }
+    disconnect(mTextChangedConnection);
+    mTextEdit = textEdit;
+    mPreviousText.clear();
+    mMatchPositions.clear();
+    mCurrentMatch.reset();
+    if (!mTextEdit) {
+        updateCountLabel();
+        return;
+    }
+    mTextChangedConnection =
+        connect(mTextEdit, &TextEdit::textChanged, this, &SearchWidget::onDocumentChanged);
+    if (isVisible()) {
+        search();
+    }
+}
+
 void SearchWidget::search() {
+    if (!mTextEdit) {
+        return;
+    }
     mPreviousText = mTextEdit->toPlainText();
 
     QTextCursor cursor(mTextEdit->document());
@@ -55,7 +81,7 @@ void SearchWidget::search() {
 }
 
 void SearchWidget::selectNextMatch() {
-    if (mMatchPositions.empty()) {
+    if (!mTextEdit || mMatchPositions.empty()) {
         return;
     }
     int minPosition = mTextEdit->textCursor().selectionStart();
@@ -67,7 +93,7 @@ void SearchWidget::selectNextMatch() {
 }
 
 void SearchWidget::selectPreviousMatch() {
-    if (mMatchPositions.empty()) {
+    if (!mTextEdit || mMatchPositions.empty()) {
         return;
     }
     int maxPosition = mTextEdit->textCursor().selectionStart();
@@ -102,11 +128,14 @@ void SearchWidget::highlightMatches() {
 }
 
 void SearchWidget::removeHighlights() {
+    if (!mTextEdit) {
+        return;
+    }
     mTextEdit->setExtraSelections({});
 }
 
 void SearchWidget::onDocumentChanged() {
-    if (!isVisible()) {
+    if (!mTextEdit || !isVisible()) {
         return;
     }
     // When we highlight the search matches, documentChanged() is emitted. Compare current text with

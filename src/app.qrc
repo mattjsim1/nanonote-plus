@@ -1,8 +1,8 @@
 <RCC>
     <qresource prefix="/">
-        <file>appicon/sc-apps-nanonote.svg</file>
-        <file>appicon/256-apps-nanonote.png</file>
-        <file>appicon/512-apps-nanonote.png</file>
-        <file>appicon/1024-apps-nanonote.png</file>
+        <file>appicon/sc-apps-nanonote-plus.svg</file>
+        <file>appicon/256-apps-nanonote-plus.png</file>
+        <file>appicon/512-apps-nanonote-plus.png</file>
+        <file>appicon/1024-apps-nanonote-plus.png</file>
     </qresource>
 </RCC>

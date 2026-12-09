@@ -1,32 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Copyright 2023 Aurélien Gâteau -->
+<!-- Copyright 2023 Aurélien Gâteau. Nanonote+ changes by mattjsim1. -->
 <component type="desktop-application">
-  <id>com.agateau.nanonote</id>
+  <id>io.github.mattjsim1.nanonote_plus</id>
   <metadata_license>CC0-1.0</metadata_license>
-  <name>Nanonote</name>
+  <name>Nanonote+</name>
   <summary>
-    A minimalist note taking application.
+    A minimalist note taking application, with tabs
   </summary>
   <description>
     <p>
-      Nanonote is a minimalist note taking application.
+      Nanonote+ is a minimalist note taking application. It is a fork of Nanonote by Aurélien Gâteau which adds tabs and saving notes to files.
     </p>
     <p>
-      It automatically saves anything you type. Being minimalist means it has no synchronisation, does not support multiple documents, images or any advanced formatting (the only formatting is highlighting URLs and Markdown-like headings).
+      It automatically saves anything you type. Each note gets its own tab, and notes can be saved to, or opened from, any text file. Being minimalist means it has no synchronisation, images or any advanced formatting (the only formatting is highlighting URLs and Markdown-like headings).
     </p>
   </description>
   <categories>
     <category>Utility</category>
     <category>TextEditor</category>
   </categories>
-  <developer id="com.agateau">
-    <name>Aurélien Gâteau</name>
+  <developer id="io.github.mattjsim1">
+    <name>mattjsim1</name>
   </developer>
-  <url type="homepage">https://agateau.com/</url>
-  <url type="bugtracker">https://github.com/agateau/nanonote/issues</url>
-  <url type="donation">https://agateau.com/support</url>
-  <url type="vcs-browser">https://github.com/agateau/nanonote</url>
-  <launchable type="desktop-id">com.agateau.nanonote.desktop</launchable>
+  <url type="homepage">https://github.com/mattjsim1/nanonote-plus</url>
+  <url type="bugtracker">https://github.com/mattjsim1/nanonote-plus/issues</url>
+  <url type="vcs-browser">https://github.com/mattjsim1/nanonote-plus</url>
+  <launchable type="desktop-id">io.github.mattjsim1.nanonote_plus.desktop</launchable>
   <releases>
     <release version="1.5.0" date="2026-09-26">
       <description>
@@ -201,12 +200,12 @@
     </release>
   </releases>
   <provides>
-    <binary>nanonote</binary>
+    <binary>nanonote-plus</binary>
   </provides>
-  <project_license>GPL-3.0-or-later</project_license>
+  <project_license>BSD-3-Clause-Clear</project_license>
   <screenshots>
     <screenshot type="default">
-      <image type="source" width="1049" height="741">https://github.com/agateau/nanonote/raw/1.3.91/screenshot.png</image>
+      <image type="source" width="1307" height="696">https://github.com/mattjsim1/nanonote-plus/raw/HEAD/screenshot.png</image>
     </screenshot>
   </screenshots>
   <content_rating type="oars-1.1"/>
