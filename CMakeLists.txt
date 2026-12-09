@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.17)
 project(nanonote-plus
-    VERSION 1.5.0
+    VERSION 1.0.0
     DESCRIPTION "Minimalist note taking application, with tabs"
     HOMEPAGE_URL "https://github.com/mattjsim1/nanonote-plus"
 )
