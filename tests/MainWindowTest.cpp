@@ -134,9 +134,8 @@ TEST_CASE("MainWindow tabs") {
             clickInNextMessageBox("Move to Trash");
             findAction(window.get(), "Close Tab")->trigger();
             CHECK(!QFile::exists(path));
-            QString trashDir =
-                QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) +
-                "/Trash/files";
+            QString trashDir = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation)
+                               + "/Trash/files";
             CHECK(QFile::exists(trashDir + "/nanonote.txt"));
 
             // Closing the last tab leaves an empty one

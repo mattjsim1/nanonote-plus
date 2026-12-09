@@ -378,7 +378,8 @@ void MainWindow::restoreTabs() {
                 "\n"
                 "https://github.com/mattjsim1/nanonote-plus/blob/HEAD/docs/tips.md\n"
                 "\n"
-                "That's all there is to say, now you can erase this text and start taking notes!\n"));
+                "That's all there is to say, now you can erase this text and start taking "
+                "notes!\n"));
             // Make sure the welcome text gets saved
             tab->document()->setModified(true);
         }
