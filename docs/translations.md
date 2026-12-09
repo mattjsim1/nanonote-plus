@@ -10,12 +10,12 @@ Translations are stored in .ts files in the [src/translations/](../src/translati
 
 ## Testing a translation
 
-- Build and install the app, preferably in a directory where you don't need to be root to install. This example assumes you install it to `$HOME/tmp/nanonote-inst`:
+- Build and install the app, preferably in a directory where you don't need to be root to install. This example assumes you install it to `$HOME/tmp/nanonote-plus-inst`:
 
     ```
     mkdir build
     cd build
-    cmake -DCMAKE_INSTALL_PREFIX=$HOME/tmp/nanonote-inst <path/to/nanonote/tree>
+    cmake -DCMAKE_INSTALL_PREFIX=$HOME/tmp/nanonote-plus-inst <path/to/nanonote-plus>
     make
     make install
     ```
@@ -23,7 +23,7 @@ Translations are stored in .ts files in the [src/translations/](../src/translati
 - Run the app, possibly with the `LANGUAGE` variable set to force the language:
 
     ```
-    LANGUAGE=<the_lang_to_test> $HOME/tmp/nanonote-inst/bin/nanonote
+    LANGUAGE=<the_lang_to_test> $HOME/tmp/nanonote-plus-inst/bin/nanonote-plus
     ```
 
 - If something is wrong: fix the translation, run `make install` and try again
