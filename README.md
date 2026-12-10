@@ -4,7 +4,7 @@
 
 <h1 align="center">Nanonote+</h1>
 
-Nanonote+ is a minimal note-taking tool forked from [Nanonote](https://github.com/agateau/nanonote), with a personal twist: tabs and file saving.
+Nanonote+ is a minimal note-taking tool forked from [Nanonote](https://github.com/agateau/nanonote), with my personal twist: tabs and file saving.
 
 ![Screenshot](screenshot.png)
 
@@ -13,20 +13,25 @@ Nanonote+ is a minimal note-taking tool forked from [Nanonote](https://github.co
 I'm a big fan of Nanonote's minimal design philosophy, but wanted to tailor it to my needs:
 
 - **Tabs**: each note gets its own tab. `Ctrl+N` opens a new tab, `Ctrl+W` closes it, `Ctrl+Tab` or `Alt+1`…`Alt+9` switch between them. Tabs are named after the first line of the note.
+
 - **Tabs come back**: Nanonote+ reopens your tabs when it starts.
+
 - **Files**: `Ctrl+S` saves your note as a .txt file anywhere , `Ctrl+Shift+S` saves under a new name, and `Ctrl+O` opens existing text files. Any changes made are autosaved.
 
-- **Icon**: My personal twist on Nanonote's well-designed original- a slick monotone color with flair of red on the cap. 
+- **Icon**: My take on Nanonote's well-designed original- a slick monotone color with flair of red on the cap. 
 
-Everything else works like Nanonote: your quick notes get saved even if you don't. Formatting includes checkable lists, clickable links, search, and display options like "Always on Top", too.
+Everything else works like Nanonote. Your quick notes get saved even if you forget. 
+
 
 ## How it works:
 
 Nanonote+ automatically saves anything you type. Each note gets its own tab. Your notes can be saved to, or opened from, any text file. 
 
-Formatting also includes highlighting URLs and Markdown-like headings.
+Formatting includes checkable lists, clickable links, search, URL highlighting, and Markdown-like headings. 
+"Always on Top" display is an option, too.
 
-More shortcuts can be found in [docs/tips.md.](docs/tips.md)
+
+More shortcuts can be found here: [docs/tips.md.](docs/tips.md)
 
 
 ## Download / Install:
