@@ -4,14 +4,14 @@
 
 <h1 align="center">Nanonote+</h1>
 
-<p align="center">Nanonote+ is a minimal note-taking tool forked from <a href="https://github.com/agateau/nanonote">Nanonote</a> plus two things I kept wishing it had: tabs and file saving.
+<p align="center">Nanonote+ is a minimal note-taking tool forked from <a href="https://github.com/agateau/nanonote">Nanonote</a>,with my personal twist: tabs and file saving.
 </p>
 
 ![Screenshot](screenshot.png)
 
 ## What's different from Nanonote?
 
-I'm a big fan of Nanonote's minimal design philosophy, but wanted to tailor it to my needs:
+I'm a big fan of Nanonote's minimal design philosophy, but wanted to tailor it around what I kept wishing it had:
 
 - **Tabs**: each note gets its own tab. `Ctrl+N` opens a new tab, `Ctrl+W` closes it, `Ctrl+Tab` or `Alt+1`…`Alt+9` switch between them. Tabs are named after the first line of the note.
 
