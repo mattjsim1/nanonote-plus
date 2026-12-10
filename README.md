@@ -4,7 +4,7 @@
 
 <h1 align="center">Nanonote+</h1>
 
-<p align="center">Nanonote+ is a minimal note-taking tool forked from <a href="https://github.com/agateau/nanonote">Nanonote</a>,with my personal twist: tabs and file saving.
+<p align="center">Nanonote+ is a minimal note-taking tool forked from <a href="https://github.com/agateau/nanonote">Nanonote</a>, with my personal twist: tabs and file saving.
 </p>
 
 ![Screenshot](screenshot.png)
