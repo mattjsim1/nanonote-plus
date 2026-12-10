@@ -10,15 +10,15 @@ Each tab is a separate note. The tab shows the first line of the note, or the fi
 - `Alt+1` to `Alt+9`: go to a tab
 - Drag tabs to reorder them
 
-Nanonote reopens your tabs when it starts.
+Nanonote+ reopens your tabs when it starts.
 
 ## Saving and opening files
 
-New notes are stored inside Nanonote and saved automatically. To keep a note as a file somewhere else, use `Ctrl+S` (or `Ctrl+Shift+S` to pick a new name). From then on, Nanonote saves your changes to that file automatically.
+New notes are stored inside Nanonote+ and saved automatically. To keep a note as a file somewhere else, use `Ctrl+S` (or `Ctrl+Shift+S` to pick a new name). From then on, Nanonote+ saves your changes to that file automatically.
 
 `Ctrl+O` opens existing text files (UTF-8) in new tabs.
 
-Closing the tab of a note which only lives inside Nanonote moves it to the trash, after asking whether you want to save it to a file first. Closing the tab of a file leaves the file where it is.
+Closing the tab of a note which only lives inside Nanonote+ moves it to the trash, after asking whether you want to save it to a file first. Closing the tab of a file leaves the file where it is.
 
 ## Moving selected lines up or down
 
@@ -32,11 +32,11 @@ When the cursor is in the middle of a line, use `Ctrl+I` or `Ctrl+U` to indent o
 
 ## Links
 
-Nanonote recognizes URLs. To open an URL with the mouse, hold `Ctrl` and click on it. To open an URL with the keyboard, move the cursor to it and use `Ctrl+G`.
+Nanonote+ recognizes URLs. To open an URL with the mouse, hold `Ctrl` and click on it. To open an URL with the keyboard, move the cursor to it and use `Ctrl+G`.
 
 ## List entries
 
-If you start a line using `-` or `*`, Nanonote automatically adds new list entries when you press Enter.
+If you start a line using `-` or `*`, Nanonote+ automatically adds new list entries when you press Enter.
 
 ## Checkable list entries
 
